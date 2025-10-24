@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Funksjoner Demo</title>
+    <link rel="stylesheet" href="style/main.css" />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <nav class="oppgave-nav">
+      <div class="nav-container">
+        <div class="nav-title">JavaScript Oppgaver</div>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Oppgave 1</a>
+          <a href="oppgave2.html" class="nav-link active">Oppgave 2</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h1>Javascript Basic Oppgave 2: Funksjoner & Metoder</h1>
+
+      <!-- Funksjon 1: Sjekk Tall -->
+      <section class="card">
+        <h2>1. Sjekk Partall/Oddetall</h2>
+        <div class="input-group">
+          <input type="number" id="tallInput" placeholder="Skriv inn et tall" />
+          <button onclick="sjekkTallDemo()">Sjekk</button>
+        </div>
+        <div id="tallResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 2: Store Bokstaver -->
+      <section class="card">
+        <h2>2. Store Bokstaver</h2>
+        <div class="input-group">
+          <input type="text" id="tekstInput" placeholder="Skriv inn tekst" />
+          <button onclick="storBokstaverDemo()">Konverter</button>
+        </div>
+        <div id="tekstResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 3: Hilsen -->
+      <section class="card">
+        <h2>3. Hilsen basert på tid</h2>
+        <div class="input-group">
+          <input type="text" id="navnInput" placeholder="Navn" />
+          <input
+            type="number"
+            id="timeInput"
+            placeholder="Time (0-23)"
+            min="0"
+            max="23"
+          />
+          <button onclick="hilsenDemo()">Hils</button>
+        </div>
+        <div id="hilsenResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 4: Fjern Første og Siste -->
+      <section class="card">
+        <h2>4. Fjern Første og Siste Element (bruk komma mellom elementer)</h2>
+        <div class="input-group">
+          <input
+            type="text"
+            id="arrayInput"
+            placeholder="Skriv elementer separert med komma"
+          />
+          <button onclick="fjernFørsteOgSisteDemo()">Fjern</button>
+        </div>
+        <div id="arrayResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 5: Oppdater String -->
+      <section class="card">
+        <h2>5. Erstatt "vanskelig" med "gøy" (også i setninger)</h2>
+        <div class="input-group">
+          <input
+            type="text"
+            id="oppdaterInput"
+            placeholder="Skriv en setning med 'vanskelig'"
+          />
+          <button onclick="oppdaterStringDemo()">Oppdater</button>
+        </div>
+        <div id="oppdaterResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 6: Array Manipulering -->
+      <section class="card">
+        <h2>6. Array Manipulering Demo</h2>
+        <button onclick="arrayManipuleringDemo()">Kjør Demo</button>
+        <div id="manipuleringResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 7: Toggle Element -->
+      <section class="card">
+        <h2>7. Toggle Element i Array</h2>
+        <div class="input-group">
+          <input
+            type="text"
+            id="toggleArrayInput"
+            placeholder="Array (separert med komma)"
+          />
+          <input
+            type="text"
+            id="toggleStringInput"
+            placeholder="Element å toggle"
+          />
+          <button onclick="toggleElementDemo()">Toggle</button>
+        </div>
+        <div id="toggleResultat" class="result"></div>
+      </section>
+
+      <!-- Funksjon 8: Legg til Emoji -->
+      <section class="card">
+        <h2>8. Legg til Emoji 😎</h2>
+        <p style="margin-bottom: 15px; color: #555; font-size: 14px">
+          <strong>Velg datatype og test:</strong><br />
+          • <strong>String:</strong> Skriv Hei → får 😎Hei😎<br />
+          • <strong>Tall:</strong> Skriv 5 → får 😎10😎 (tallet dobles)<br />
+          • <strong>Boolean:</strong> Skriv true → får 😎Ja😎, eller false → får
+          😎Slapp av😎<br />
+          • <strong>Annet:</strong> Hvis parameteret er en annen datatype → får
+          😎Kun primitive verdier😎
+        </p>
+        <div class="input-group">
+          <select id="typeSelect" onchange="toggleInputType()">
+            <option value="string">String</option>
+            <option value="number">Tall</option>
+            <option value="boolean">Boolean</option>
+            <option value="other">Annet (array/object)</option>
+          </select>
+          <input type="text" id="emojiInput" placeholder="Skriv inn verdi" />
+          <button onclick="leggTilEmojiDemo()">Legg til Emoji</button>
+        </div>
+        <div id="emojiResultat" class="result"></div>
+      </section>
+    </div>
+
+    <script src="oppgave2/script.js"></script>
+    <script src="oppgave2/demo.js"></script>
+  </body>
+</html>

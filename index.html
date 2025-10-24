@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Oppgave 1 Demo</title>
+    <link rel="stylesheet" href="style/main.css" />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <nav class="oppgave-nav">
+      <div class="nav-container">
+        <div class="nav-title">JavaScript Oppgaver</div>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link active">Oppgave 1</a>
+          <a href="oppgave2.html" class="nav-link">Oppgave 2</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h1>Javascript Basic Oppgave 1: Variables & Conditionals</h1>
+
+      <!-- Oppgave 1: Script kobling -->
+      <section class="card">
+        <h2>Oppgave 1: Koble JavaScript til HTML</h2>
+        <p style="margin-bottom: 15px; color: #aaa; font-size: 14px">
+          JavaScript-filen er koblet til denne HTML-filen med følgende kode i
+          bunnen av body-taggen:
+        </p>
+        <div
+          style="
+            background-color: #1a1a1a;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+          "
+        >
+          <code style="color: #e8b339"
+            >&lt;script src="oppgave1/script.js"&gt;&lt;/script&gt;</code
+          >
+        </div>
+        <p style="color: #aaa; font-size: 14px">
+          ✓ Dette gjør at all JavaScript-kode i script.js kjører når siden
+          lastes.
+        </p>
+      </section>
+
+      <!-- Oppgave 2: Variabler -->
+      <section class="card">
+        <h2>Oppgave 2: Variabler med Forskjellige Datatyper</h2>
+        <p style="margin-bottom: 15px; color: #aaa; font-size: 14px">
+          Klikk på knappen for å se eksempler på String, Number, Boolean og
+          Array variabler
+        </p>
+        <button onclick="visVariablerDemo()">Vis Alle Variabler</button>
+        <div id="variablerResultat" class="result"></div>
+      </section>
+
+      <!-- Oppgave 3: Operatorer -->
+      <section class="card">
+        <h2>Oppgave 3: Matematiske Operatorer</h2>
+        <div class="input-group">
+          <input
+            type="number"
+            id="tall1Input"
+            placeholder="Tall 1"
+            value="10"
+          />
+          <input type="number" id="tall2Input" placeholder="Tall 2" value="5" />
+          <button onclick="operatorerDemo()">Beregn</button>
+        </div>
+        <div id="operatorerResultat" class="result"></div>
+      </section>
+
+      <!-- Oppgave 4: IF/ELSE Login -->
+      <section class="card">
+        <h2>Oppgave 4: IF/ELSE - Login Validering</h2>
+        <p style="margin-bottom: 15px; color: #aaa; font-size: 14px">
+          Sjekker om brukeren kan logge inn basert på navn, alder og
+          blokkert-status
+        </p>
+        <div class="input-group">
+          <input
+            type="text"
+            id="userNameInput"
+            placeholder="Brukernavn"
+            value="Ola"
+          />
+          <input
+            type="number"
+            id="userAgeInput"
+            placeholder="Alder"
+            value="18"
+            min="0"
+          />
+          <label
+            style="display: flex; align-items: center; gap: 5px; color: #e0e0e0"
+          >
+            <input type="checkbox" id="userBlockedInput" />
+            Blokkert
+          </label>
+          <button onclick="loginDemo()">Test Login</button>
+        </div>
+        <div id="loginResultat" class="result"></div>
+      </section>
+
+      <!-- Oppgave 5: Ternary Conditional -->
+      <section class="card">
+        <h2>Oppgave 5: Ternary Conditional - Tittel</h2>
+        <p style="margin-bottom: 15px; color: #aaa; font-size: 14px">
+          Bruker ternary operator for å sette tittel basert på kjønn
+        </p>
+        <div class="input-group">
+          <label
+            style="display: flex; align-items: center; gap: 5px; color: #e0e0e0"
+          >
+            <input type="checkbox" id="userMaleInput" checked />
+            Mann (Mr.)
+          </label>
+          <button onclick="ternaryDemo()">Vis Tittel</button>
+        </div>
+        <div id="ternaryResultat" class="result"></div>
+      </section>
+    </div>
+
+    <script src="oppgave1/script.js"></script>
+    <script src="oppgave1/demo.js"></script>
+  </body>
+</html>
